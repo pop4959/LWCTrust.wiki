@@ -1,3 +1,1 @@
-There is only one permission. It is enabled by default, but you can disable it using a permission plugin if there are groups that shouldn't have access to trusts.
-
-* lwctrust.trust
+The plugin's main permission is `lwctrust.trust`, which grants access to the /trust command and is given to players by default. You can deny the permission to any groups that shouldn't have access to protection trust features. Sub-command permissions, `lwctrust.trust.add`, `lwctrust.trust.remove`, and `lwctrust.trust.list` can also be individually disabled if desired.
